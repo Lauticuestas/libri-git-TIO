@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diario Digital Tudai</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo-container">
+        <img class="logo" src="logoDiario.png" alt="Logo de Diario Digital Tudai">
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Último Momento</a></li>
+          <li><a href="#">Nosotros</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <h1 class="titulo-principal">Diario Digital Tudai</h1>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container layout-grid">
+
+      <!-- Publicidad pasa a ser un <aside> -->
+      <aside class="publicidades">
+        <!-- Contenido publicitario -->
+      </aside>
+
+      <!-- Las noticias se agrupan en un contenedor -->
+      <section class="noticias-feed">
+
+        <article class="noticia">
+          <span class="categoria">Noticias Políticas</span>
+          <h2>
+            <a href="noticia-politica.html">Tensión en el Congreso: Se aprueba la Ley de Horarios Flexibles...</a>
+          </h2>
+          <p>En una sesión maratónica que se extendió hasta la madrugada, la Cámara de Diputados aprobó con 142 votos
+            a favor y 110 en contra el polémico proyecto de ley que obliga a las dependencias públicas y empresas
+            privadas a implementar turnos rotativos...</p>
+
+          <a href="noticia-politica.html">
+            <img class="imagen-noticia" src="cuidadoMascotas.jpg" alt="Empleado con su mascota en la oficina">
+          </a>
+          <a class="btn-leer-mas" href="noticia-politica.html">Leer noticia completa &rarr;</a>
+        </article>
+
+        <article class="noticia">
+          <span class="categoria">Noticias Deportivas</span>
+          <h2>
+            <a href="noticia-deportes.html">¡Épica remontada! El Barcelona clasifica a la final de la Champions...</a>
+          </h2>
+          <p>En una noche inolvidable, el conjunto blaugrana dio la vuelta a un marcador adverso de 0-2...</p>
+
+          <a href="noticia-deportes.html">
+            <img class="imagen-noticia" src="barcelonaFinal.jpg" alt="Festejo del Barcelona tras clasificar">
+          </a>
+          <a class="btn-leer-mas" href="noticia-deportes.html">Leer noticia completa &rarr;</a>
+        </article>
+
+      </section>
+    </div>
+    <div class="container-formulario">
+      <form action="" class="formulario">
+        <h2>Datos personales</h2>
+
+        <div class="campo">
+          <label for="nombre">Nombre y Apellido:</label>
+          <input type="text" id="nombre" name="nombre" value="">
+        </div>
+
+        <div class="campo">
+          <label for="dni">Documento:</label>
+          <input type="text" id="dni" name="dni" value="">
+        </div>
+
+        <div class="campo">
+          <label for="fecha-nacimiento">Fecha de nacimiento:</label>
+          <input type="date" id="fecha-nacimiento" name="fecha-nacimiento">
+        </div>
+
+        <div class="campo">
+          <label for="direccion">Dirección:</label>
+          <input type="text" id="direccion" name="direccion" value="">
+        </div>
+
+        <h2>Datos laborales</h2>
+
+        <div class="campo">
+          <label for="nombre_empresa">Nombre de la empresa:</label>
+          <input type="text" id="nombre_empresa" name="nombre_empresa" value="">
+        </div>
+
+        <div class="campo">
+          <label for="actividad">Actividad:</label>
+          <input type="text" id="actividad" name="actividad" value="">
+        </div>
+
+        <div class="campo">
+          <label for="direccion_empresa">Dirección:</label>
+          <input type="text" id="direccion_empresa" name="direccion_empresa" value="">
+        </div>
+
+        <div class="campo campo-textarea">
+          <label for="observaciones">Observaciones:</label>
+          <textarea id="observaciones" name="observaciones"></textarea>
+        </div>
+
+        <button type="submit">Registrarse</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>DiarioDigitalTudai - 2026</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
